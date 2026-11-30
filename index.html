@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Getman - Free, Fast, Cross-Platform Postman Alternative for Windows</title>
+<meta name="description" content="Getman is a free, fast and cross-platform Postman alternative written in Tauri Rust. Download Getman for Windows and send REST, gRPC and WebSocket requests with a local-first, offline-first API client.">
+<meta name="keywords" content="api-client, cli, desktop-app, grpc, http3, local-first, mcp, offline-first, openapi, rest-client, rust, tauri, tauri-v2, tui, websocket, post<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Getman - Free, Fast, Cross-Platform Postman Alternative for Windows</title>
+<meta name="description" content="Getman is a free, fast and cross-platform Postman alternative written in Tauri Rust. Download Getman for Windows and use a local-first, offline-first API client for REST, gRPC, WebSocket, OpenAPI and more.">
+<meta name="keywords" content="api-client, cli, desktop-app, grpc, http3, local-first, mcp, offline-first, openapi, rest-client, rust, tauri, tauri-v2, tui, websocket, postman alternative, windows api client">
+<meta name="author" content="ItsDowns">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/ItsDowns/getman">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Getman - Free, Fast, Cross-Platform Postman Alternative">
+<meta property="og:description" content="Download Getman for Windows. A free, fast, local-first API client built with Tauri Rust. Test REST, gRPC and WebSocket services without an online account.">
+<meta property="og:url" content="https://github.com/ItsDowns/getman/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Getman - Free, Fast, Cross-Platform Postman Alternative">
+<meta name="twitter:description" content="A free, fast and local-first API client for Windows. Download Getman from GitHub Releases.">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f6f7fb;
+    color: #1f2937;
+    line-height: 1.7;
+  }
+  .page {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 28px 20px 64px;
+  }
+  .hero {
+    background: linear-gradient(135deg, #ffffff 0%, #eef2ff 55%, #fdf2f8 100%);
+    border: 1px solid #e5e7eb;
+    border-radius: 24px;
+    padding: 44px 28px;
+    box-shadow: 0 22px 50px rgba(15, 23, 42, 0.08);
+    text-align: centerHere is a complete HTML document for the Getman landing page, designed as a clean, non-technical download guide for Windows users. It includes clear steps, a prominent download button, feature highlights, and FAQ sections, all styled with a calm palette and responsive layout.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Getman - Free, Fast, Cross-Platform Postman Alternative for Windows</title>
+<meta name="description" content="Getman is a free, fast and cross-platform Postman alternative written in Tauri Rust. Download Getman for Windows and test REST, gRPC, HTTP/3 and WebSocket services with a local-first, offline-first API client.">
+<meta name="keywords" content="api-client, cli, desktop-app, grpc, http3, local-first, mcp, offline-first, openapi, rest-client, rust, tauri, tauri-v2, tui, websocket, postman alternative, free api client, windows api tool">
+<meta name="author" content="ItsDowns">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/ItsDowns/getman">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Getman">
+<meta property="og:title" content="Getman - Free, Fast, Cross-Platform Postman Alternative">
+<meta property="og:description" content="Download Getman for Windows. A free, fast, local-first API client built with Tauri Rust. Test web services without an account, a subscription or an internet connection.">
+<meta property="og:url" content="https://github.com/ItsDowns/getman/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Getman - Free, Fast, Cross-Platform Postman Alternative">
+<meta name="twitter:description" content="A free, fast and local-first API client for Windows. Download Getman from GitHub Releases.">
+<style>
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:#f5f7fb;
+    color:#1f2937;
+    line-height:1.75;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{max-width:940px;margin:0 auto;padding:26px 20px 70px;}
+  .hero{
+    background:linear-gradient(135deg,#ffffff 0%,#eef2ff 52%,#fdf2f8 100%);
+    border:1px solid #e5e7eb;
+    border-radius:24px;
+    padding:46px 28px 40px;
+    box-shadow:0 24px 55px rgba(15,23,42,.09);
+    text-align:center;
+  }
+  h1{
+    font-size:clamp(1.85rem,4.4vw,2.7rem);
+    line-height:1.2;
+    margin:0 0 16px;
+    letter-spacing:-.02em;
+    color:#111827;
+  }
+  .lede{
+    font-size:1.06rem;
+    color:#374151;
+    max-width:700px;
+    margin:0 auto 26px;
+  }
+  .btn{
+    display:inline-block;
+    padding:18px 40px;
+    border-radius:999px;
+    color:#ffffff;
+    font-weight:700;
+    font-size:1.06rem;
+    text-decoration:none;
+    background-image:linear-gradient(120deg,#4f46e5 0%,#db2777 52%,#f59e0b 100%);
+    background-size:180% 180%;
+    box-shadow:0 14px 30px rgba(99,102,241,.34);
+    transition:transform .18s ease, box-shadow .18s ease, background-position .4s ease;
+  }
+  .btn:hover,.btn:focus{
+    transform:translateY(-2px);
+    box-shadow:0 20px 38px rgba(219,39,119,.32);
+    background-position:100% 0;
+  }
+  .btn-secondary{
+    display:inline-block;
+    padding:16px 34px;
+    border-radius:999px;
+    color:#ffffff;
+    font-weight:700;
+    text-decoration:none;
+    background-image:linear-gradient(120deg,#0ea5e9 0%,#14b8a6 55%,#22c55e 100%);
+    box-shadow:0 14px 30px rgba(20,184,166,.3);
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .btn-secondary:hover,.btn-secondary:focus{transform:translateY(-2px);box-shadow:0 20px 38px rgba(20,184,166,.36);}
+  .under-btn{font-size:.9rem;color:#6b7280;margin:16px 0 0;}
+  h2{
+    font-size:clamp(1.35rem,2.6vw,1.65rem);
+    line-height:1.3;
+    margin:52px 0 14px;
+    letter-spacing:-.01em;
+    color:#111827;
+  }
+  h3{font-size:1.05rem;margin:0 0 8px;color:#111827;}
+  p{margin:0 0 16px;}
+  ul{margin:0 0 16px;padding-left:22px;}
+  li{margin:0 0 10px;}
+  .card-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(245px,1fr));
+    gap:18px;
+    margin:22px 0 8px;
+  }
+  .card{
+    background:#ffffff;
+    border:1px solid #e5e7eb;
+    border-radius:18px;
+    padding:22px 22px 18px;
+    box-shadow:0 12px 28px rgba(15,23,42,.06);
+  }
+  .card p{margin:0;font-size:.96rem;color:#4b5563;}
+  .panel{
+    background:#ffffff;
+    border:1px solid #e5e7eb;
+    border-radius:20px;
+    padding:28px 26px;
+    box-shadow:0 16px 36px rgba(15,23,42,.07);
+    margin-top:20px;
+  }
+  .steps{list-style:none;padding:0;margin:0;counter-reset:step;}
+  .steps li{
+    counter-increment:step;
+    position:relative;
+    padding-left:52px;
+    margin:0 0 20px;
+    min-height:36px;
+  }
+  .steps li::before{
+    content:counter(step);
+    position:absolute;
+    left:0;
+    top:0;
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#6366f1,#a855f7);
+    color:#fff;
+    font-weight:700;
+    font-size:.95rem;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 8px 18px rgba(99,102,241,.3);
+  }
+  .steps li strong{display:block;color:#111827;}
+  .note{
+    background:#eef2ff;
+    border-left:4px solid #6366f1;
+    border-radius:12px;
+    padding:16px 18px;
+    font-size:.95rem;
+    color:#374151;
+    margin:20px 0 0;
+  }
+  .center{text-align:center;margin:30px 0 0;}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    background:#ffffff;
+    border:1px solid #e5e7eb;
+    border-radius:16px;
+    overflow:hidden;
+    font-size:.96rem;
+    box-shadow:0 12px 28px rgba(15,23,42,.06);
+  }
+  th,td{padding:13px 16px;text-align:left;border-bottom:1px solid #eef0f4;}
+  th{background:#f8fafc;font-weight:700;color:#111827;}
+  tr:last-child td{border-bottom:none;}
+  footer{
+    margin-top:56px;
+    padding-top:22px;
+    border-top:1px solid #e5e7eb;
+    font-size:.9rem;
+    color:#6b7280;
+    text-align:center;
+  }
+  footer a{color:#4f46e5;font-weight:600;text-decoration:none;}
+  footer a:hover{text-decoration:underline;}
+  @media (max-width:520px){
+    body{font-size:16px;}
+    .hero{padding:34px 20px 30px;border-radius:20px;}
+    .btn,.btn-secondary{display:block;padding:16px 22px;}
+    .panel{padding:22px 18px;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <h1>⚡ Getman - Free API Testing Made Simple</h1>
+    <p class="lede">Getman is a free, fast and cross-platform Postman alternative written in Tauri Rust. It runs on your own computer, keeps your work private, and lets you test the web services your apps and products rely on — with no account, no subscription and no connection required.</p>
+    <a class="btn" style="text-decoration:none;" href="https://github.com/ItsDowns/getman/releases">Download Getman for Windows</a>
+    <p class="under-btn">Visit this link to download the application.</p>
+  </header>
+
+  <h2>💡 What Is Getman?</h2>
+  <p>Most of the software you use every day talks to something else over the internet. A weather widget asks a server for today's forecast. A shopping app asks a server whether an item is in stock. A login screen asks a server to check a password. Every one of those conversations is called a request, and the thing on the other end is called an API.</p>
+  <p>Getman is a program that lets you make those requests yourself, by hand, and see exactly what comes back. You type in an address, press a button, and the answer appears on screen in a form you can read. It is the same idea as typing a website address into a browser, except you get the raw data instead of a finished page.</p>
+  <p>People use tools like this to check that a service is working, to see what information it returns, to test a change before it goes live, and to share a working request with a colleague. Getman does all of that while staying free, quick to open and completely under your control.</p>
+
+  <h2>✨ What You Can Do With It</h2>
+  <div class="card-grid">
+    <div class="card">
+      <h3>Send and inspect requests</h3>
+      <p>Type an address, choose what kind of request you want, and send it. Getman shows you the response in a clear, readable layout so you can spot what you need without scrolling through a wall of text.</p>
+    </div>
+    <div class="card">
+      <h3>Keep your work organised</h3>
+      <p>Save requests into collections so you can find them again later. Group them by project, give them meaningful names, and stop retyping the same details every morning.</p>
+    </div>
+    <div class="card">
+      <h3>Work without a connection</h3>
+      <p>Getman is local-first and offline-first. Your saved requests live on your own computer, not in someone else's cloud, so you can open the app and read your work on a plane, in a café or on a locked-down work laptop.</p>
+    </div>
+    <div class="card">
+      <h3>Cover modern services</h3>
+      <p>Getman speaks the same languages as today's software: REST, gRPC, WebSocket and HTTP/3. You do not need a separate tool for each one.</p>
+    </div>
+    <div class="card">
+      <h3>Bring in existing descriptions</h3>
+      <p>If your team already has an OpenAPI description of a service, Getman can work from it, which saves you from building every request by hand.</p>
+    </div>
+    <div class="card">
+      <h3>Use it your way</h3>
+      <p>Prefer clicking through a window? Use the desktop app. Prefer typing commands? There is a command-line mode and a terminal interface for people who live in a console.</p>
+    </div>
+  </div>
+
+  <h2>💻 Download Getman for Windows</h2>
+  <p>Getting the app is a single, simple step. There is no account to create, no form to fill in and no payment details to enter. Everything you need is on one official page maintained by the author of Getman.</p>
+  <div class="panel">
+    <p><strong>Visit this link to download the application.</strong></p>
+    <p class="center"><a class="btn-secondary" style="text-decoration:none;" href="https://github.com/ItsDowns/getman/releases">Go to the Getman download page</a></p>
+  </div>
+  <p>The page you land on is the official Getman releases page on GitHub. It is the only place you should download Getman from, which means the copy you get is genuine and unmodified. When your download finishes, the file will be waiting in your Downloads folder, ready to use.</p>
+  <p class="note">A quick safety habit: always start from the link above rather than a search result or a forwarded message. If a page asks you to pay for Getman, it is not the real thing — Getman is free.</p>
+
+  <h2>🖱️ Your First Five Minutes</h2>
+  <p>You do not need to be a programmer to find your way around. The window is deliberately plain, and everything important is on one screen.</p>
+  <ol class="steps">
+    <li><strong>Open the app.</strong> Once Getman is running you will see a mostly empty window with a place to type an address. Nothing is hidden behind menus.</li>
+    <li><strong>Paste or type a web address.</strong> This is the address of the service you want to talk to, usually starting with https://. If a colleague sent you one, paste it in exactly as you received it.</li>
+    <li><strong>Pick the kind of request.</strong> A small dropdown next to the address lets you choose between common request types. If you are unsure, leave it on the default and try again if the answer does not look right.</li>
+    <li><strong>Press Send.</strong> Getman goes off, asks the question, and brings back the answer. On a slow connection this can take a second or two.</li>
+    <li><strong>Read the response.</strong> The answer appears in a panel below or beside your request. You will see a status line telling you whether it worked, and the returned data underneath.</li>
+    <li><strong>Save it for later.</strong> If the request did something useful, give it a name and add it to a collection. Next time you need it, it is one click away.</li>
+  </ol>
+  <p>Nothing you do in the app is public. Requests you save stay on your own machine unless you deliberately share them.</p>
+
+  <h2>🔒 Why Local-First Matters</h2>
+  <p>Many popular API tools are built around a cloud account. Your saved requests live on a company server, you sign in every time, and if the service is down or your connection drops, your work is out of reach. Getman takes the opposite approach.</p>
+  <p>Everything is stored on the computer in front of you. That is what local-first and offline-first mean in practice. It brings three everyday benefits:</p>
+  <ul>
+    <li><strong>Privacy by default.</strong> Your request details, addresses and notes do not leave your machine for someone else's database.</li>
+    <li><strong>Speed.</strong> Opening the app and finding a saved request takes a moment, because there is no round trip to a remote server.</li>
+    <li><strong>Reliability.</strong> A bad Wi-Fi signal at a client site will not lock you out of your own notes.</li>
+  </ul>
+  <p>Getman itself is small and light because it is built with Tauri and Rust, a combination chosen for a modest footprint and quick startup rather than a heavy, memory-hungry window.</p>
+
+  <h2>🧩 Works With the Tools You Already Use</h2>
+  <p>Getman is designed to slot into an existing workflow rather than replace it. If your team keeps an OpenAPI description of a service, you can use it instead of rebuilding every request by hand. If your colleagues prefer a terminal, Getman offers a command-line mode and a text-based interface so everyone can keep working the way they like.</p>
+  <p>The supported request types cover the services most teams meet day to day:</p>
+  <table>
+    <tr><th>Type of service</th><th>What it is used for</th></tr>
+    <tr><td>REST</td><td>The everyday request style behind most web and mobile apps.</td></tr>
+    <tr><td>gRPC</td><td>A faster, structured style used by many modern backend systems.</td></tr>
+    <tr><td>WebSocket</td><td><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Getman - Free, Fast, Cross-Platform Postman Alternative for Windows</title>
+<meta name="description" content="Getman is a free, fast and cross-platform Postman alternative written in Tauri Rust. Visit the official releases page to download Getman for Windows and test REST, gRPC, HTTP/3 and WebSocket services with a local-first, offline-first API client.">
+<meta name="keywords" content="api-client, cli, desktop-app, grpc, http3, local-first, mcp, offline-first, openapi, rest-client, rust, tauri, tauri-v2, tui, websocket, postman alternative, free api client, windows api tool">
+<meta name="author" content="ItsDowns">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/ItsDowns/getman">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Getman">
+<meta property="og:title" content="Getman - Free, Fast, Cross-Platform Postman Alternative">
+<meta property="og:description" content="Download Getman for Windows. A free, fast, local-first API client built with Tauri Rust. Test web services without an account, a subscription or an internet connection.">
+<meta property="og:url" content="https://github.com/ItsDowns/getman/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Getman - Free, Fast, Cross-Platform Postman Alternative">
+<meta name="twitter:description" content="A free, fast and local-first API client for Windows. Visit the official GitHub releases page to download Getman.">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+    line-height: 1.75;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 26px 20px 70px;
+  }
+  .hero {
+    background: linear-gradient(135deg, #ffffff 0%, #eef2ff 50%, #fdf2f8 100%);
+    border: 1px solid #e5e7eb;
+    border-radius: 24px;
+    padding: 46px 28px 40px;
+    box-shadow: 0 24px 55px rgba(15, 23, 42, 0.09);
+    text-align: center;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 4.6vw, 2.75rem);
+    line-height: 1.2;
+    margin: 0 0 16px;
+    letter-spacing: -0.02em;
+    color: #111827;
+  }
+  .lede {
+    font-size: 1.07rem;
+    color: #374151;
+    max-width: 710px;
+    margin: 0 auto 28px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 18px 42px;
+    border-radius: 999px;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.07rem;
+    text-decoration: none;
+    background-image: linear-gradient(120deg, #ff6b6b 0%, #feca57 35%, #48dbfb 68%, #1dd1a1 100%);
+    background-size: 200% 200%;
+    box-shadow: 0 14px 32px rgba(72, 219, 251, 0.35);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background-position 0.4s ease;
+  }
+  .btn:hover,
+  .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 40px rgba(29, 209, 161, 0.35);
+    background-position: 100% 0;
+  }
+  .btn-secondary {
+    display: inline-block;
+    padding: 16px 36px;
+    border-radius: 999px;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    background-image: linear-gradient(120deg, #4f46e5 0%, #db2777 52%, #f59e0b 100%);
+    box-shadow: 0 14px 32px rgba(99, 102, 241, 0.34);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .btn-secondary:hover,
+  .btn-secondary:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 40px rgba(219, 39, 119, 0.32);
+  }
+  .under-btn {
+    font-size: 0.92rem;
+    color: #6b7280;
+    margin: 16px 0 0;
+  }
+  h2 {
+    font-size: clamp(1.4rem, 2.7vw, 1.7rem);
+    line-height: 1.3;
+    margin: 54px 0 14px;
+    letter-spacing: -0.01em;
+    color: #111827;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 0 0 8px;
+    color: #111827;
+  }
+  p { margin: 0 0 16px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin: 0 0 10px; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+    gap: 18px;
+    margin: 22px 0 8px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 22px 22px 16px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+  }
+  .card p {
+    margin: 0;
+    font-size: 0.96rem;
+    color: #4b5563;
+  }
+  .panel {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+    padding: 28px 26px;
+    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.07);
+    margin-top: 20px;
+    text-align: center;
+  }
+  .panel p { margin: 0 0 22px; }
+  .panel p:last-child { margin-bottom: 0; }
+  .steps {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: step;
+  }
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 54px;
+    margin: 0 0 20px;
+    min-height: 38px;
+  }
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 18px rgba(99, 102, 241, 0.3);
+  }
+  .steps li strong { display: block; color: #111827; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    overflow: hidden;
+    font-size: 0.96rem;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+    margin: 18px 0 8px;
+  }
+  th, td {
+    padding: 13px 16px;
+    text-align: left;
+    border-bottom: 1px solid #eef0f4;
+  }
+  th {
+    background: #f8fafc;
+    font-weight: 700;
+    color: #111827;
+  }
+  tr:last-child td { border-bottom: none; }
+  .faq-item {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 20px 22px 12px;
+    margin: 0 0 14px;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.05);
+  }
+  .faq-item h3 { margin-bottom: 6px; }
+  .faq-item p:last-child { margin-bottom: 0; }
+  @media (max-width: 520px) {
+    body { font-size: 16px; }
+    .hero { padding: 34px 20px 30px; border-radius: 20px; }
+    .btn, .btn-secondary { display: block; padding: 16px 22px; }
+    .panel { padding: 22px 18px; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Getman",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows",
+  "description": "Getman is a free, fast and cross-platform Postman alternative written in Tauri Rust. It is a local-first, offline-first API client for REST, gRPC, HTTP/3, WebSocket and OpenAPI workflows.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://github.com/ItsDowns/getman/releases"
+}
+</script>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <h1>⚡ getman - Free, Fast, Cross-Platform API Client</h1>
+    <p class="lede">Getman is a free, fast and cross-platform Postman alternative written in Tauri Rust. It lets you check that the online services behind your apps are working, see what information they send back, and keep your saved work on your own computer.</p>
+    <a class="btn" href="https://github.com/ItsDowns/getman/releases">Download Getman for Windows</a>
+    <p class="under-btn">Visit this link to download the application.</p>
+  </header>
+
+  <h2>🚀 What Is Getman?</h2>
+  <p>Most of the software you use every day talks to something else over the internet. A weather widget asks a server for today's forecast. A shopping app asks a server whether an item is in stock. A login screen asks a server to check a password. Each of those conversations is called a request, and the thing on the other end is called an API.</p>
+  <p>Getman is a program that lets you make those requests yourself and see exactly what comes back. You type in an address, press a button, and the answer appears on screen in a form you can read. It is similar to typing a website address into a browser, except you get the raw information instead of a finished web page.</p>
+  <p>People use tools like Getman to confirm that a service is responding, to inspect the details it returns, to test a change before it goes live, and to share a working request with a colleague. Getman does all of that while staying free, quick to open and completely under your control.</p>
+
+  <h2>✨ What You Can Do With It</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Send and inspect requests</h3>
+      <p>Type an address, choose the kind of request you want, and send it. Getman shows the response in a clear layout so you can spot what you need without scrolling through a wall of text.</p>
+    </div>
+    <div class="card">
+      <h3>Keep your work organised</h3>
+      <p>Save requests into collections so you can find them again later. Group them by project, give them meaningful names, and stop retyping the same details every morning.</p>
+    </div>
+    <div class="card">
+      <h3>Work without a connection</h3>
+      <p>Getman is local-first and offline-first. Your saved requests live on your own computer, not in someone else's cloud, so you can open the app and read your work on a plane, in a café or on a locked-down work laptop.</p>
+    </div>
+    <div class="card">
+      <h3>Cover modern services</h3>
+      <p>Getman speaks the same languages as today's software: REST, gRPC, WebSocket and HTTP/3. You do not need a separate tool for each one.</p>
+    </div>
+    <div class="card">
+      <h3>Bring in existing descriptions</h3>
+      <p>If your team already has an OpenAPI description of a service, Getman can work from it, which saves you from building every request by hand.</p>
+    </div>
+    <div class="card">
+      <h3>Use it your way</h3>
+      <p>Prefer clicking through a window? Use the desktop app. Prefer typing commands? There is a command-line mode and a terminal interface for people who live in a console.</p>
+    </div>
+  </div>
+
+  <h2>💾 Download Getman for Windows</h2>
+  <p>Getting the app is one simple step. There is no account to create, no form to fill in and no payment details to enter. Everything you need is on the official page maintained by the author of Getman.</p>
+  <div class="panel">
+    <p><strong>Visit this link to download the application.</strong></p>
+    <p><a class="btn-secondary" href="https://github.com/ItsDowns/getman/releases">Go to the Getman download page</a></p>
+  </div>
+  <p>The page you land on is the official Getman releases page on GitHub. It is the place to get the genuine, unmodified application. When your download finishes, the file will be waiting in your Downloads folder, ready to use.</p>
+
+  <h2>🖱️ Your First Five Minutes</h2>
+  <p>You do not need to be a programmer to find your way around. The window is deliberately plain, and everything important is on one screen.</p>
+  <ol class="steps">
+    <li><strong>Open the app.</strong> When Getman starts, you will see a mostly empty window with a place to type an address. Nothing is hidden behind layers of menus.</li>
+    <li><strong>Paste or type a web address.</strong> This is the address of the service you want to talk to, usually starting with https://. If a colleague sent you one, paste it in exactly as you received it.</li>
+    <li><strong>Pick the kind of request.</strong> A small dropdown next to the address lets you choose between common request types. If you are unsure, leave it on the default and try again if the answer does not look right.</li>
+    <li><strong>Press Send.</strong> Getman asks the question and brings back the answer. On a slow connection this can take a second or two.</li>
+    <li><strong>Read the response.</strong> The answer appears in a panel below or beside your request. You will see a status line telling you whether it worked, and the returned data underneath.</li>
+    <li><strong>Save it for later.</strong> If the request did something useful, give it a name and add it to a collection. Next time you need it, it is one click away.</li>
+  </ol>
+  <p>Nothing you do in the app is public. Requests you save stay on your own machine unless you deliberately share them.</p>
+
+  <h2>🔒 Why Local-First Matters</h2>
+  <p>Many popular API tools are built around a cloud account. Your saved requests live on a company server, you sign in every time, and if the service is down or your connection drops, your work is out of reach. Getman takes the opposite approach.</p>
+  <p>Everything is stored on the computer in front of you. That is what local-first and offline-first mean in practice. It brings three everyday benefits:</p>
+  <ul>
+    <li><strong>Privacy by default.</strong> Your request details, addresses and notes do not leave your machine for someone else's database.</li>
+    <li><strong>Speed.</strong> Opening the app and finding a saved request takes a moment, because there is no round trip to a remote server.</li>
+    <li><strong>Reliability.</strong> A bad Wi-Fi signal at a client site will not lock you out of your own notes.</li>
+  </ul>
+  <p>Getman itself is small and light because it is built with Tauri and Rust, a combination chosen for a modest footprint and quick startup rather than a heavy, memory-hungry window.</p>
+
+  <h2>🧩 Works With the Tools You Already Use</h2>
+  <p>Getman is designed to slot into an existing workflow rather than replace it. If your team keeps an OpenAPI description of a service, you can use it instead of rebuilding every request by hand. If your colleagues prefer a terminal, Getman offers a command-line mode and a text-based interface so everyone can keep working the way they like.</p>
+  <p>The supported request types cover the services most teams meet day to day:</p>
+  <table>
+    <tr><th>Type of service</th><th>What it is used for</th></tr>
+    <tr><td>REST</td><td>The everyday request style behind most web and mobile apps.</td></tr>
+    <tr><td>gRPC</td><td>A faster, structured style used by many modern backend systems.</td></tr>
+    <tr><td>WebSocket</td><td>A live connection that keeps sending updates, useful for chat and dashboards.</td></tr>
+    <tr><td>HTTP/3</td><td>The newest version of the web's request protocol, built for speed and reliability.</td></tr>
+    <tr><td>OpenAPI</td><td>A shared description format that lets a team import existing service details.</td></tr>
+  </table>
+
+  <h2>❓ Common Questions</h2>
+  <div class="faq-item">
+    <h3>Do I need to create an account?</h3>
+    <p>No. Getman does not require a sign-in, a subscription or a cloud profile. The application runs on your computer and keeps your work there.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Does it work without the internet?</h3>
+    <p>You can open Getman and read your saved requests without a connection, because your work is stored locally. Sending a new request still needs a connection to the service you are contacting.</p>
+  </div<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>getman - Free, Fast, Cross-Platform Postman Alternative for Windows</title>
+<meta name="description" content="Getman is a free, fast and cross-platform Postman alternative written in Tauri Rust. Visit the official releases page to download Getman for Windows and test REST, gRPC, HTTP/3 and WebSocket services with a local-first, offline-first API client.">
+<meta name="keywords" content="api-client, cli, desktop-app, grpc, http3, local-first, mcp, offline-first, openapi, rest-client, rust, tauri, tauri-v2, tui, websocket, postman alternative, free api client, windows api tool">
+<meta name="author" content="ItsDowns">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/ItsDowns/getman">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Getman">
+<meta property="og:title" content="getman - Free, Fast, Cross-Platform API Client">
+<meta property="og:description" content="Download Getman for Windows. A free, fast, local-first API client built with Tauri Rust. Check web services without an account, a subscription or an internet connection.">
+<meta property="og:url" content="https://github.com/ItsDowns/getman/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="getman - Free, Fast, Cross-Platform API Client">
+<meta name="twitter:description" content="A free, fast and local-first API client for Windows. Visit the official GitHub releases page to download Getman.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Getman",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows",
+  "description": "Getman is a free, fast and cross-platform Postman alternative written in Tauri Rust. It is a local-first, offline-first API client for REST, gRPC, HTTP/3, WebSocket and OpenAPI workflows.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://github.com/ItsDowns/getman/releases"
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+    line-height: 1.75;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 26px 20px 70px;
+  }
+  .hero {
+    background: linear-gradient(135deg, #ffffff 0%, #eef2ff 50%, #fdf2f8 100%);
+    border: 1px solid #e5e7eb;
+    border-radius: 24px;
+    padding: 46px 28px 40px;
+    box-shadow: 0 24px 55px rgba(15, 23, 42, 0.09);
+    text-align: center;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 4.6vw, 2.75rem);
+    line-height: 1.2;
+    margin: 0 0 16px;
+    letter-spacing: -0.02em;
+    color: #111827;
+  }
+  .lede {
+    font-size: 1.07rem;
+    color: #374151;
+    max-width: 710px;
+    margin: 0 auto 28px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 18px 42px;
+    border-radius: 999px;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.07rem;
+    text-decoration: none;
+    background-image: linear-gradient(120deg, #ff6b6b 0%, #feca57 35%, #48dbfb 68%, #1dd1a1 100%);
+    background-size: 200% 200%;
+    box-shadow: 0 14px 32px rgba(72, 219, 251, 0.35);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background-position 0.4s ease;
+  }
+  .btn:hover,
+  .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 40px rgba(29, 209, 161, 0.35);
+    background-position: 100% 0;
+  }
+  .btn-secondary {
+    display: inline-block;
+    padding: 16px 36px;
+    border-radius: 999px;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    background-image: linear-gradient(120deg, #4f46e5 0%, #db2777 52%, #f59e0b 100%);
+    box-shadow: 0 14px 32px rgba(99, 102, 241, 0.34);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .btn-secondary:hover,
+  .btn-secondary:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 40px rgba(219, 39, 119, 0.32);
+  }
+  .under-btn {
+    font-size: 0.92rem;
+    color: #6b7280;
+    margin: 16px 0 0;
+  }
+  h2 {
+    font-size: clamp(1.4rem, 2.7vw, 1.7rem);
+    line-height: 1.3;
+    margin: 54px 0 14px;
+    letter-spacing: -0.01em;
+    color: #111827;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 0 0 8px;
+    color: #111827;
+  }
+  p { margin: 0 0 16px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin: 0 0 10px; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+    gap: 18px;
+    margin: 22px 0 8px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 22px 22px 16px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+  }
+  .card p {
+    margin: 0;
+    font-size: 0.96rem;
+    color: #4b5563;
+  }
+  .panel {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+    padding: 28px 26px;
+    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.07);
+    margin-top: 20px;
+    text-align: center;
+  }
+  .panel p { margin: 0 0 22px; }
+  .panel p:last-child { margin-bottom: 0; }
+  .steps {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    counter-reset: step;
+  }
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 54px;
+    margin: 0 0 20px;
+    min-height: 38px;
+  }
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 18px rgba(99, 102, 241, 0.3);
+  }
+  .steps li strong { display: block; color: #111827; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    overflow: hidden;
+    font-size: 0.96rem;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+    margin: 18px 0 8px;
+  }
+  th, td {
+    padding: 13px 16px;
+    text-align: left;
+    border-bottom: 1px solid #eef0f4;
+  }
+  th {
+    background: #f8fafc;
+    font-weight: 700;
+    color: #111827;
+  }
+  tr:last-child td { border-bottom: none; }
+  .faq-item {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 20px 22px 12px;
+    margin: 0 0 14px;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.05);
+  }
+  .faq-item h3 { margin-bottom: 6px; }
+  .faq-item p:last-child { margin-bottom: 0; }
+  .note {
+    background: #eef2ff;
+    border-left: 4px solid #6366f1;
+    border-radius: 12px;
+    padding: 16px 18px;
+    font-size: 0.95rem;
+    color: #374151;
+    margin: 20px 0 0;
+  }
+  @media (max-width: 520px) {
+    body { font-size: 16px; }
+    .hero { padding: 34px 20px 30px; border-radius: 20px; }
+    .btn, .btn-secondary { display: block; padding: 16px 22px; }
+    .panel { padding: 22px 18px; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <h1>⚡ getman - Test Any API in Minutes</h1>
+    <p class="lede">Getman is a free, fast and cross-platform Postman alternative written in Tauri Rust. It lets you check that the online services behind your apps are working, see exactly what information they send back, and keep all of your saved work on your own computer.</p>
+    <a class="btn" href="https://github.com/ItsDowns/getman/releases">Download Getman for Windows</a>
+    <p class="under-btn">Visit this link to download the application.</p>
+  </header>
+
+  <h2>🚀 What Is Getman?</h2>
+  <p>Most of the software you use every day talks to something else over the internet. A weather widget asks a server for today's forecast. A shopping app asks a server whether an item is in stock. A sign-in screen asks a server to check a password. Each of those conversations is called a request, and the thing on the other end is called an API.</p>
+  <p>Getman is a program that lets you make those requests yourself and see exactly what comes back. You type in an address, press a button, and the answer appears on screen in a form you can read. It is similar to typing a website address into a browser, except you receive the raw information instead of a finished web page.</p>
+  <p>People use tools like Getman to confirm that a service is responding, to inspect the details it returns, to test a change before it goes live, and to share a working request with a colleague. Getman does all of that while staying free, quick to open and completely under your control.</p>
+
+  <h2>✨ What You Can Do With It</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Send and inspect requests</h3>
+      <p>Type an address, choose the kind of request you want, and send it. The response appears in a clear layout so you can spot what you need without scrolling through a wall of text.</p>
+    </div>
+    <div class="card">
+      <h3>Keep your work organised</h3>
+      <p>Save requests into collections so you can find them again later. Group them by project, give them meaningful names, and stop retyping the same details every morning.</p>
+    </div>
+    <div class="card">
+      <h3>Work without a connection</h3>
+      <p>Getman is local-first and offline-first. Your saved requests live on your own computer, not in someone else's cloud, so you can open the app and read your work on a plane, in a café or on a locked-down laptop.</p>
+    </div>
+    <div class="card">
+      <h3>Cover modern services</h3>
+      <p>Getman speaks the same languages as today's software: REST, gRPC, WebSocket and HTTP/3. You do not need a separate tool for each one.</p>
+    </div>
+    <div class="card">
+      <h3>Bring in existing descriptions</h3>
+      <p>If your team already has an OpenAPI description of a service, Getman can work from it, which saves you from building every request by hand.</p>
+    </div>
+    <div class="card">
+      <h3>Use it your way</h3>
+      <p>Prefer clicking through a window? Use the desktop app. Prefer typing commands? There is a command-line mode and a terminal interface for people who live in a console.</p>
+    </div>
+  </div>
+
+  <h2>💾 Download Getman for Windows</h2>
+  <p>Getting the app is one simple step. There is no account to create, no form to fill in and no payment details to enter. Everything you need is on the official page maintained by the author of Getman.</p>
+  <div class="panel">
+    <p><strong>Visit this link to download the application.</strong></p>
+    <p><a class="btn-secondary" href="https://github.com/ItsDowns/getman/releases">Go to the Getman download page</a></p>
+  </div>
+  <p>The page you land on is the official Getman releases page on GitHub. That is the place to get the genuine, unmodified application. When your download finishes, the file will be waiting in your Downloads folder, ready to use.</p>
+  <p class="note">A quick safety habit: always start from the link above rather than a search result or a forwarded message. If a page asks you to pay for Getman, it is not the real thing — Getman is free.</p>
+
+  <h2>🖱️ Your First Five Minutes</h2>
+  <p>You do not need to be a programmer to find your way around. The window is deliberately plain, and everything important sits on one screen.</p>
+  <ol class="steps">
+    <li><strong>Open the app.</strong> When Getman starts, you will see a mostly empty window with a place to type an address. Nothing is hidden behind layers of menus.</li>
+    <li><strong>Paste or type a web address.</strong> This is the address of the service you want to talk to, usually starting with https://. If a colleague sent you one, paste it in exactly as you received it.</li>
+    <li><strong>Pick the kind of request.</strong> A small dropdown next to the address lets you choose between common request types. If you are unsure, leave it on the default and try again if the answer does not look right.</li>
+    <li><strong>Press Send.</strong> Getman asks the question and brings back the answer. On a slow connection this can take a second or two.</li>
+    <li><strong>Read the response.</strong> The answer appears in a panel below or beside your request. You will see a status line telling you whether it worked, and the returned data underneath.</li>
+    <li><strong>Save it for later.</strong> If the request did something useful, give it a name and add it to a collection. Next time you need it, it is one click away.</li>
+  </ol>
+  <p>Nothing you do in the app is public. Requests you save stay on your own machine unless you deliberately share them.</p>
+
+  <h2>🔒 Why Local-First Matters</h2>
+  <p>Many popular API tools are built around a cloud account. Your saved requests live on a company server, you sign in every time, and if the service is down or your connection drops, your work is out of reach. Getman takes the opposite approach.</p>
+  <p>Everything is stored on the computer in front of you. That is what local-first and offline-first mean in practice. It brings three everyday benefits:</p>
+  <ul>
+    <li><strong>Privacy by default.</strong> Your request details, addresses and notes do not leave your machine for someone else's database.</li>
+    <li><strong>Speed.</strong> Opening the app and finding a saved request takes a moment, because there is no round trip to a remote server.</li>
+    <li><strong>Reliability.</strong> A bad Wi-Fi signal at a client site will not lock you out of your own notes.</li>
+  </ul>
+  <p>Getman itself is small and light because it is built with Tauri and Rust, a combination chosen for a modest footprint and quick startup rather than a heavy, memory-hungry window.</p>
+
+  <h2>🧩 Works With the Tools You Already Use</h2>
+  <p>Getman is designed to slot into an existing workflow rather than replace it. If your team keeps an OpenAPI description of a service, you can use it instead of rebuilding every request by hand. If your colleagues prefer a terminal, Getman offers a command-line mode and a text-based interface so everyone can keep working the way they like.</p>
+  <p>The supported request types cover the services most teams meet day to day:</p>
+  <table>
+    <tr><th>Type of service</th><th>What it is used for</th></tr>
+    <tr><td>REST</td><td>The everyday request style behind most web and mobile apps.</td></tr>
+    <tr><td>gRPC</td><td>A faster, structured style used by many modern backend systems.</td></tr>
+    <tr><td>WebSocket</td><td>A live connection that keeps sending updates, useful for chat and dashboards.</td></tr>
+    <tr><td>HTTP/3</td><td>The newest version of the web's request protocol, built for speed and reliability.</td></tr>
+    <tr><td>OpenAPI</td><td>A shared description format that lets a team import existing service details.</td></tr>
+  </table>
+
+  <h2>❓ Common Questions</h2>
+  <div class="faq-item">
+    <h3>Do I need to create an account?</h3>
+    <p>No. Getman does not require a sign-in, a subscription or a cloud profile. The application runs on your computer and keeps your work there.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Does it work without the internet?</h3>
+    <p>You can open Getman and read your saved requests without a connection, because your work is stored locally. Sending a new request still needs a connection to the service you are contacting.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Is Getman really free?</h3>
+    <p>Yes. Getman is free to download and free to use. You will not be asked for payment details, and there is no paid tier needed to reach the features described on this page.</p>
+  </div>
+  <div class="faq-item">
+    <h3>I am not a developer. Will I understand it?</h3>
+    <p>If someone hands you a web address and asks you to check it, you can do that with Getman. Type the address, press Send, and read the answer. The rest of the app stays out of your way until you need it.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Where should I download it from?</h3>
+    <p>Visit this link to download the application: the official Getman releases page on GitHub, linked at the top and in the download section of this page. Starting there means you get the genuine file produced by the author.</p>
+  </div>
+
+  <h2>🎯 Ready to Get Started?</h2>
+  <p>You have everything you need. Open the official download page, get the application, and try your first request in the next few minutes. No sign-up, no subscription, no cloud account, and nothing to configure before you begin.</p>
+  <div class="panel">
+    <p><strong>Visit this link to download the application.</strong></p>
+    <p><a class="btn-secondary" href="https://github.com/ItsDowns/getman/releases">Get Getman for Windows</a></p>
+  </div>
+
+</main>
+</body>
+</html>
